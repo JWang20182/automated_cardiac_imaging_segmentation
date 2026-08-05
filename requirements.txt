@@ -1,0 +1,30 @@
+# Deep Learning Core
+torch>=2.0.0
+torchvision
+torchaudio
+
+# Biomedical Segmentation Framework
+nnunetv2>=2.2
+
+# Medical Image I/O & Processing
+nibabel>=5.0.0
+MedPy>=0.4.0
+scikit-image>=0.20.0
+scipy>=1.10.0
+
+# Data Manipulation & Metrics
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Dataset Access
+huggingface_hub>=0.16.0
+
+# Visualization & Animation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+imageio>=2.30.0
+imageio-ffmpeg>=0.4.8
+
+# Utilities & Progress Tracking
+tqdm>=4.65.0
+yacs>=0.1.8
